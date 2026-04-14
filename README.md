@@ -73,7 +73,7 @@ Built SNS monitoring system collecting drug-promotion posts via custom APIs, ext
 Engineered massive-scale pipeline processing millions of daily network records. Designed 8-stage URL extraction logic with Airflow and ELK Stack for proactive threat tracking.
 
 ### **AI Smishing Detection API** *(2024)*
-Developed ML-based real-time smishing URL detection with feature engineering on URL patterns. Deployed REST API currently integrated in LG Uplus's AI call assistant app.
+Developed ML-based real-time smishing URL detection with feature engineering on URL patterns. Deployed REST API currently integrated in production.
 
 ### **Malicious App Analysis Platform** *(2024)*
 Built end-to-end pipeline for automated APK collection from ISP logs. Engineered static/dynamic analysis automation with custom ML inference and full-stack admin platform (FastAPI+Vue.js).
@@ -105,9 +105,9 @@ Built end-to-end pipeline for automated APK collection from ISP logs. Engineered
 
 ### Let's Connect
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rixk751@naver.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rlxk751@naver.com)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ehddy)
-[![Blog](https://img.shields.io/badge/Blog-03C75A?style=for-the-badge&logo=naver&logoColor=white)](https://blog.naver.com/rixk751)
+[![Blog](https://img.shields.io/badge/Blog-03C75A?style=for-the-badge&logo=naver&logoColor=white)](https://blog.naver.com/rlxk751)
 
 <br>
 
