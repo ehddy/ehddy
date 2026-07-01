@@ -22,8 +22,7 @@
 
 ### Research at SKKU
 - **M.S. in Data Science**, Sungkyunkwan University
-- Developing **PhishWalk**: Autonomous web agent for phishing detection
-- Building Docker-based benchmarks for interactive threat analysis
+- Interested in autonomous LLM agents for cybersecurity applications
 
 </td>
 <td width="50%">
