@@ -27,8 +27,8 @@
 </td>
 <td width="50%">
 
-### Industry @ Plantynet
-- Leading AI/ML initiatives for cybersecurity solutions
+### Industry
+- Leading AI/ML initiatives at a security & harmful-content-blocking company
 - Processing millions of daily network records
 - Deploying production ML models for major telcos
 
@@ -107,6 +107,7 @@ Built end-to-end pipeline for automated APK collection from ISP logs. Engineered
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rlxk751@naver.com)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ehddy)
 [![Blog](https://img.shields.io/badge/Blog-03C75A?style=for-the-badge&logo=naver&logoColor=white)](https://blog.naver.com/rlxk751)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dongyo-kim-617688254)
 
 <br>
 
