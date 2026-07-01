@@ -21,7 +21,7 @@
 <td width="50%">
 
 ### Research at SKKU
-- **M.S. in Data Science** (GPA: 4.5/4.5)
+- **M.S. in Data Science**, Sungkyunkwan University
 - Developing **PhishWalk**: Autonomous web agent for phishing detection
 - Building Docker-based benchmarks for interactive threat analysis
 
